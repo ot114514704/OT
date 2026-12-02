@@ -1,0 +1,1056 @@
+{
+  "version": "1.49",
+  "name": "ict-xauusd-assembly-1.49-20261202",
+  "chart_snapshot": {
+    "day_rows": 523,
+    "week_rows": 105
+  },
+  "mt5_native_sha256": "6e0f822159e095f2722ab88ea15b88458c1884a0756300108c4ffb8686780777",
+  "orders_sent": 0,
+  "files": {
+    "DemoFeed/ICT_Trader/H1Profiles.tsv": {
+      "bytes": 2079084,
+      "sha256": "002e54745cc3cedf0ee34f7c16c15710478686a97e06f6235c7a7181a545964b"
+    },
+    "MQL5/Experts/ForexAI_20261130_Profiles/FusionWave.ex5": {
+      "bytes": 1649158,
+      "sha256": "18125e5012e2b9b9224b0f2c07740603dd21828baa6667d2bf66d94960d2e52d"
+    },
+    "MQL5/Indicators/ForexAI_20261130_Profiles/Candidates/FusionLuCandidates.ex5": {
+      "bytes": 67340,
+      "sha256": "9e5cd2aff52e2d64726683c4c5b8d650ce9683a0775778247926a16548183d5a"
+    },
+    "MQL5/Indicators/ForexAI_20261130_Profiles/ICTProfiles/ICT_H1_Profiles.ex5": {
+      "bytes": 511634,
+      "sha256": "6e0f822159e095f2722ab88ea15b88458c1884a0756300108c4ffb8686780777"
+    },
+    "MQL5/Indicators/ForexAI_20261130_Profiles/MainPullback/FusionWave_MainPullback.ex5": {
+      "bytes": 196884,
+      "sha256": "302d60c8eee7fc4b461f04878382cfd3a90757654e185ef9cd6cb84af42efff4"
+    },
+    "MQL5/Indicators/ForexAI_20261130_Profiles/Optional_Lines/FusionLuLines.ex5": {
+      "bytes": 193946,
+      "sha256": "451017c0014af0d42ca4246e7889cf77b1f9d15365b7eb9aa961db1d63b0b02f"
+    },
+    "MQL5/Indicators/ForexAI_20261130_Profiles/PushView/FusionLuPushView.ex5": {
+      "bytes": 618556,
+      "sha256": "aa2902cb1fa030f3d56db93e6641f2279080ce332751d1772097834c21811872"
+    },
+    "MQL5/Indicators/ForexAI_20261130_Profiles/Sweep/FusionLuSweep.ex5": {
+      "bytes": 52844,
+      "sha256": "a6bb88ee7a5c72dd3ab5b9a7c185c60811c75e43f7feff489fd65e42ab1a994c"
+    },
+    "MQL5/Profiles/Templates/ForexAI_Profiles_20261130.tpl": {
+      "bytes": 11564,
+      "sha256": "dbf4690809f8532188a997519e0353815f70f2631814481bf81e61e9b3e833f5"
+    },
+    "README.md": {
+      "bytes": 1412,
+      "sha256": "bff7c262791b57071373a3c784558e9316587966c9e42f72a06f4ae5fe9f58b5"
+    },
+    "RuntimeOverlay/ict_ai/assembled_profile_reference.py": {
+      "bytes": 13147,
+      "sha256": "3d1e31a51048944a3854c884aca52c0a9849bf69c8549d210c54ee22e7af0ba6"
+    },
+    "RuntimeOverlay/ict_ai/profile_behavior.py": {
+      "bytes": 17209,
+      "sha256": "bcb00b20b074c4961f060e053f17b800f4c34d68d4af64a0c7ab8d50a706c5c2"
+    },
+    "RuntimeOverlay/scripts/audit_ict_assembled_reference_bridge.py": {
+      "bytes": 4179,
+      "sha256": "41df36a3e8fbd169de9a56d5b3c2b0b787d5ba3207b0a716bc50bbafe7311680"
+    },
+    "RuntimeOverlay/scripts/export_ict_assembled_reference.py": {
+      "bytes": 7539,
+      "sha256": "de2f56c418cb0a1cae52ec26746be17a208ab00324871c7dc8b2a4587b78d84d"
+    },
+    "RuntimeOverlay/scripts/export_ict_daily_behavior.py": {
+      "bytes": 8763,
+      "sha256": "baf7592f035f9ef09487c33f22b227cc9e09c2c899c6465a857599941e739f70"
+    },
+    "RuntimeOverlay/scripts/export_ict_two_year_profile_history.py": {
+      "bytes": 10111,
+      "sha256": "908bf058a6bbb759523777c015231e490daa8308dc255faaf07f51ee1139c22d"
+    },
+    "RuntimeOverlay/scripts/export_mt5_profiles_fast_receipts.py": {
+      "bytes": 14196,
+      "sha256": "d998ea42b88edb7c301e865aef6112ca1f8b1d0b0e420631da6c676d8bf84bf1"
+    },
+    "RuntimeOverlay/scripts/recover_ict_profile_history.py": {
+      "bytes": 6363,
+      "sha256": "453386c82b9e7b8124541d68e146ad9572ff98430cacea7b79521a093d5a9b73"
+    },
+    "Source/FusionLuCandidates/FW_Tree.mqh": {
+      "bytes": 6451,
+      "sha256": "85cec5ffb2b0b600f82cfb395212cb163e9a49b5b9b5ba27ace6c0d4a6f24fca"
+    },
+    "Source/FusionLuCandidates/ForexAIChartInteraction.mqh": {
+      "bytes": 1949,
+      "sha256": "fb69618d431af328cdc4f2a5617aa3d21a4222f16c6f2bc4dae5bab21f2cbfcd"
+    },
+    "Source/FusionLuCandidates/FusionLuCandidates.mq5": {
+      "bytes": 29054,
+      "sha256": "a240c2465bbc464104edf78f6ace2e452edff0d984eb1fa2728b0e1ca9f072ab"
+    },
+    "Source/FusionLuCandidates/LUCD_HSplit.mqh": {
+      "bytes": 6779,
+      "sha256": "42c2c054e7226ef9a002514e0878ce1a1c29e811aee171f241a704021e6080f6"
+    },
+    "Source/FusionLuLines/FusionLuLines.mq5": {
+      "bytes": 11945,
+      "sha256": "acff38d745fd6acd1338fcd62a246ee4b511f3889f8afa99720cc724897e173b"
+    },
+    "Source/FusionLuLines/FusionLuPushViewCore.mqh": {
+      "bytes": 4653,
+      "sha256": "6823612c50161c4644cf2fa1710b3ffc24e035958691e586105b47c45a79007a"
+    },
+    "Source/FusionLuLines/FusionLuSliced.mqh": {
+      "bytes": 21067,
+      "sha256": "2047c1f1598b7be850cd75e3a0cfa3a7dfe4d893621ef3bce6ea2169a51d8c95"
+    },
+    "Source/FusionLuLines/Machine1_FusionLuLines.mqh": {
+      "bytes": 87916,
+      "sha256": "25222dc4a7f655ae02792c82af44acf48fefc486b3cd8954adb043b3e2d01b53"
+    },
+    "Source/FusionLuLines/Machine1_FusionLuPush.mqh": {
+      "bytes": 22216,
+      "sha256": "fd6c9aca5a97d82c8db3c2a5f73ac06372c67cdc33946a72d5a91ff38632aa45"
+    },
+    "Source/FusionLuPushView/ForexAIChartInteraction.mqh": {
+      "bytes": 1949,
+      "sha256": "fb69618d431af328cdc4f2a5617aa3d21a4222f16c6f2bc4dae5bab21f2cbfcd"
+    },
+    "Source/FusionLuPushView/FusionLuPbTable.mqh": {
+      "bytes": 2194248,
+      "sha256": "c5090aef81d13a403ae12e642a2d1e2cd714811a06732dcdaed379ed9a7f5cc4"
+    },
+    "Source/FusionLuPushView/FusionLuPushView.mq5": {
+      "bytes": 21626,
+      "sha256": "f2f175d971593ebd045fd5631f8770982908c6cbd3c6a71fcd86fae5b763eb8b"
+    },
+    "Source/FusionLuPushView/FusionLuPushViewCore.mqh": {
+      "bytes": 48376,
+      "sha256": "2f5f833f8e746ee96052e7af17db5be8c2ce54a483d3f19be263cc2453ed8993"
+    },
+    "Source/FusionLuPushView/FusionLuSliced.mqh": {
+      "bytes": 21840,
+      "sha256": "6abc2aa6159b885e551e115dd754b1afc33b788a4f821b5160a83b4dc91851c5"
+    },
+    "Source/FusionLuPushView/Machine1_FusionLuLines.mqh": {
+      "bytes": 89939,
+      "sha256": "77c9b7d004e3871f69a45c2436c71d26d0d86153d32881ab84debb307f2cacfc"
+    },
+    "Source/FusionLuPushView/Machine1_FusionLuPush.mqh": {
+      "bytes": 30218,
+      "sha256": "1f927aaa9e592ead324eae5bc7907c2e8c914d3eb02ca63a36bf4596bde33812"
+    },
+    "Source/FusionLuSweep/ForexAIChartInteraction.mqh": {
+      "bytes": 1949,
+      "sha256": "fb69618d431af328cdc4f2a5617aa3d21a4222f16c6f2bc4dae5bab21f2cbfcd"
+    },
+    "Source/FusionLuSweep/FusionLuSweep.mq5": {
+      "bytes": 23935,
+      "sha256": "e57fa89ec2ff832111acb2d48024f9597febfbaac400c07d7a5c10e64d52cd02"
+    },
+    "Source/FusionWave/ForexAIChartInteraction.mqh": {
+      "bytes": 1290,
+      "sha256": "c9a332d507a536f48522f72bdd4694dd314411703905ac0d464718d08634cd77"
+    },
+    "Source/FusionWave/FusionWave_Dev.mq5": {
+      "bytes": 263,
+      "sha256": "6e0d8c7f5d562c79a15be546f219c99abf16f0127149abac72a816a8a4f74e06"
+    },
+    "Source/FusionWave/Machine1_BookCorridor.mqh": {
+      "bytes": 7610,
+      "sha256": "4192e085f8b101c135dd055e8f257deda3bad18f3675eed4f9fe1808eeb0222e"
+    },
+    "Source/FusionWave/Machine1_BookFusionPublish.mqh": {
+      "bytes": 9944,
+      "sha256": "372f34fc8402643fd6651473faf11d6e14261962f2a052730a7155cb3b89c8e2"
+    },
+    "Source/FusionWave/Machine1_BookGuidedFusion.mqh": {
+      "bytes": 6736,
+      "sha256": "609ea874a5bc479bcfa099251da19b2d367ee25efa80a3b8bb46eb9e61ef6ef1"
+    },
+    "Source/FusionWave/Machine1_BookRail.mqh": {
+      "bytes": 3037,
+      "sha256": "7d6f1f1978d6c823b702b4a7b3619ad4950be1d9c0e1cb0984d6bc89843d4110"
+    },
+    "Source/FusionWave/Machine1_CandidateInventory.mqh": {
+      "bytes": 8865,
+      "sha256": "5c511ce65ef00d7bfff40514f07d2bb957f4f63cac41286c748f7a782bdb0e87"
+    },
+    "Source/FusionWave/Machine1_CausalBreakout.mqh": {
+      "bytes": 8046,
+      "sha256": "7d62c33f65559899b31541d95243c107cd8f1c15dd512da96ba39f9c8686fd38"
+    },
+    "Source/FusionWave/Machine1_CausalLifecycle.mqh": {
+      "bytes": 8519,
+      "sha256": "a8a7694c90511ea40f2ba16cf72b3ca6be5f4ad0adf78e4b4e370958f0d4322e"
+    },
+    "Source/FusionWave/Machine1_CausalSequence.mqh": {
+      "bytes": 5381,
+      "sha256": "2ea72318274d078cfde760d981754c18b47b2f0ca46114c18f81c0212e978c35"
+    },
+    "Source/FusionWave/Machine1_FusionButtonPoll.mqh": {
+      "bytes": 3770,
+      "sha256": "ec067e476c2aa757daa7aef25cae4d57a2f9ad1dae6e3d092059fa51f4f5da01"
+    },
+    "Source/FusionWave/Machine1_FusionCausalSwings.mqh": {
+      "bytes": 25216,
+      "sha256": "7c7edc8e5e988e8f23645d01459fc42e4a9426cc830d8ea44ed8e02e4ed4120e"
+    },
+    "Source/FusionWave/Machine1_FusionChartWaves.mqh": {
+      "bytes": 82020,
+      "sha256": "390c7a59ac42b7424aa47e8910c8028c7e4e376d93c9000fa29ddd861a4fabc1"
+    },
+    "Source/FusionWave/Machine1_FusionComplexProof.mqh": {
+      "bytes": 4996,
+      "sha256": "9a4053cc170d11fb876089a83abd390c36f7efed579f1721dbdf921c8b440468"
+    },
+    "Source/FusionWave/Machine1_FusionCompoundDetail.mqh": {
+      "bytes": 5385,
+      "sha256": "2a8b59b3dbda2a420d323cd19643f65d6ed7e3a84608903602022109d3313b1e"
+    },
+    "Source/FusionWave/Machine1_FusionCorrectionContext.mqh": {
+      "bytes": 12521,
+      "sha256": "74b774fdff7fd09a965c79c5201c4490b6427ba166b4fc8686b5f3c932957fb7"
+    },
+    "Source/FusionWave/Machine1_FusionCorrectionDisplay.mqh": {
+      "bytes": 9654,
+      "sha256": "31a67c86b3fad7790fac413b895e265db264a4482fe7d3fc6c52e96588c841c4"
+    },
+    "Source/FusionWave/Machine1_FusionCorrectionHierarchy.mqh": {
+      "bytes": 10542,
+      "sha256": "f3008f750a9f0e89d68c679bd03fb4276fc364f16bd8e2f755aabe317beea4d1"
+    },
+    "Source/FusionWave/Machine1_FusionCurrentDegree.mqh": {
+      "bytes": 73751,
+      "sha256": "ae3bae1f3283c7f6d92e822e1bf79d07b26600d7e8fa747b614826e3ac777669"
+    },
+    "Source/FusionWave/Machine1_FusionCurrentEvidence.mqh": {
+      "bytes": 2420,
+      "sha256": "757249a09e39a3dfec779cf3e73dcd033d6394844cfa71a595748ed8020b4e7c"
+    },
+    "Source/FusionWave/Machine1_FusionCurrentLayoutRules.mqh": {
+      "bytes": 1500,
+      "sha256": "929157eeaa19f86b051b3dfd3139c43e9c13b146496dce82e151c5db4353a0f3"
+    },
+    "Source/FusionWave/Machine1_FusionCurrentMeasuredProof.mqh": {
+      "bytes": 7597,
+      "sha256": "7208b603a563b7d2d7efcfdca3ce52f72d1e7393863655ca727f3dd477714c40"
+    },
+    "Source/FusionWave/Machine1_FusionCurrentOutline.mqh": {
+      "bytes": 34704,
+      "sha256": "156dc3489cb1aff27dba880c7be84df0c52115f7c5ef5a0e87b0539c9eab5faa"
+    },
+    "Source/FusionWave/Machine1_FusionCurrentProofTypes.mqh": {
+      "bytes": 1763,
+      "sha256": "3e7d1b7c968ef64687dc0f15818e063699e1779fe76f0141336ab9a8b45b44f2"
+    },
+    "Source/FusionWave/Machine1_FusionCurrentRefinement.mqh": {
+      "bytes": 1311,
+      "sha256": "5d8bc65d8e7264dbf532418a696f4469355d980f6f79f0817106c066c00cafb1"
+    },
+    "Source/FusionWave/Machine1_FusionCurrentRoleAdapter.mqh": {
+      "bytes": 4360,
+      "sha256": "4b0b68d7b56a7bbfa12f9ab35b2141a53ffdae9ff38bc701174690ea2d79a156"
+    },
+    "Source/FusionWave/Machine1_FusionCurrentSelectedProof.mqh": {
+      "bytes": 69437,
+      "sha256": "3f42677a098004159ce444d3e40407a7f5081e0975a47f24b6844e0c32277bf4"
+    },
+    "Source/FusionWave/Machine1_FusionDegreeGrammar.mqh": {
+      "bytes": 11822,
+      "sha256": "6b5ca30098bdc5a4e1f9f326b1d27ce65ee764fddb3c4946d79c64735197d782"
+    },
+    "Source/FusionWave/Machine1_FusionDegreeParent.mqh": {
+      "bytes": 5882,
+      "sha256": "a13c05c1230d3c899755ef9e121ad8e9b0b8626ab334c93c1566cebca87072e1"
+    },
+    "Source/FusionWave/Machine1_FusionDegreePartition.mqh": {
+      "bytes": 6449,
+      "sha256": "a512719ee10738753aa2d864eed4d87efc09b8bd4c26f873ceede475174a295b"
+    },
+    "Source/FusionWave/Machine1_FusionDegreeScore.mqh": {
+      "bytes": 3680,
+      "sha256": "9ecef0b2fc9bf4910441d8fe74d9c2c36fe39dae617ee8ccb1eb35e62be27d93"
+    },
+    "Source/FusionWave/Machine1_FusionDegreeShadow.mqh": {
+      "bytes": 4448,
+      "sha256": "82c5c8371b692531260b682bd52f8c58802fd90bf517136bf486f6595fcae604"
+    },
+    "Source/FusionWave/Machine1_FusionDirectDegree.mqh": {
+      "bytes": 14089,
+      "sha256": "c64182ec81de587ad977d9b0427c555fca7b71cd684dcd8870f7a849111bd0ef"
+    },
+    "Source/FusionWave/Machine1_FusionDrawingPolicy.mqh": {
+      "bytes": 3481,
+      "sha256": "bc840dd6d4d5cc079d9d46ec489446d5d99664fb5eef89476945c14529cca7c0"
+    },
+    "Source/FusionWave/Machine1_FusionExtensionChildren.mqh": {
+      "bytes": 10123,
+      "sha256": "1a55dd2e8dee0e6c9f10485b08d073b2f1f1bdf85b292bbd2aa3d375671f9ae3"
+    },
+    "Source/FusionWave/Machine1_FusionExtremeGuard.mqh": {
+      "bytes": 25650,
+      "sha256": "ab5bb03a9b5a86d2545d640c43a0383654c7daf72dd7f87621fb5109e8aa7978"
+    },
+    "Source/FusionWave/Machine1_FusionExtremeRecovery.mqh": {
+      "bytes": 17988,
+      "sha256": "e12bd825022dce843ff6b1619dac5f6d2e41dd531f329bc77497b5f142cadd73"
+    },
+    "Source/FusionWave/Machine1_FusionExtremeRecoveryPaint.mqh": {
+      "bytes": 7486,
+      "sha256": "2caf784adb03151806a36fd4ec56d44ba3616777dea7f69c748a45b958c99b7a"
+    },
+    "Source/FusionWave/Machine1_FusionFormEndpoints.mqh": {
+      "bytes": 3193,
+      "sha256": "7e6e283650d87aa6cc264e35aba786abbecfce82359da7e77037dcafc18f7501"
+    },
+    "Source/FusionWave/Machine1_FusionFormingFour.mqh": {
+      "bytes": 2843,
+      "sha256": "f27c58174089b1617463a2f14dc99b825274b5d51d17adbbd71ee8e7fc20a090"
+    },
+    "Source/FusionWave/Machine1_FusionGroupLineage.mqh": {
+      "bytes": 25226,
+      "sha256": "99fbef6e840b642ac048a3f15a8459311aa24286df7cb128bd09568e8ebdd615"
+    },
+    "Source/FusionWave/Machine1_FusionInternalPolicy.mqh": {
+      "bytes": 6244,
+      "sha256": "b5e4da2cc4c767a53fa023ceab1deed333ed2ed99bb99eb95b6e52244fc66829"
+    },
+    "Source/FusionWave/Machine1_FusionIntrabarOrder.mqh": {
+      "bytes": 2908,
+      "sha256": "65f9cd3bf91fc18f760b5df291dcadd77b0027ae9ed88186a6f31de7ad289842"
+    },
+    "Source/FusionWave/Machine1_FusionJointRoles.mqh": {
+      "bytes": 4624,
+      "sha256": "455a89612595ddaec08a48cc8fdb00b32c7eacc967bd47e08dce8e8975efae32"
+    },
+    "Source/FusionWave/Machine1_FusionLifecycleHost.mqh": {
+      "bytes": 70550,
+      "sha256": "c38ab8c789278a2588dd17fab6b9ef019c0716d1b8cd20cdd6f515becd286bb9"
+    },
+    "Source/FusionWave/Machine1_FusionLiveCount.mqh": {
+      "bytes": 41892,
+      "sha256": "0e6f5502590ebde7f66b583cdc1be048347daa706142699858eb463f64aa37b0"
+    },
+    "Source/FusionWave/Machine1_FusionLiveRules.mqh": {
+      "bytes": 7953,
+      "sha256": "08120a2fe3ffe723dd761d4979329f448e53a006fc1e5a789d4ca6ed5d0652ba"
+    },
+    "Source/FusionWave/Machine1_FusionMotiveGrammar.mqh": {
+      "bytes": 2892,
+      "sha256": "75ae2b4985f00480e72b5229c6c2e96f84a31a9f0a195bf6f312b2fe721d72a7"
+    },
+    "Source/FusionWave/Machine1_FusionNativeWindows.mqh": {
+      "bytes": 13528,
+      "sha256": "5b4f0c0923e956a6a405943682173c5e8cecbcdf396fbb7d112a762e845e1881"
+    },
+    "Source/FusionWave/Machine1_FusionNestedProfile.mqh": {
+      "bytes": 2875,
+      "sha256": "b416b553b85740cba8014ce7d8b03d8402355f764b60536daad297c30273d82c"
+    },
+    "Source/FusionWave/Machine1_FusionObservedExtremes.mqh": {
+      "bytes": 4850,
+      "sha256": "fba9a0eae9c23b5d2389a17c3a7ed98ea48417e3d7fbed886d47586a57a22e08"
+    },
+    "Source/FusionWave/Machine1_FusionObservedPriceGaps.mqh": {
+      "bytes": 4274,
+      "sha256": "7a16ad2518fd1bd897cdfe1bc65ce609e6d69c316a6f57cb39a654885f846e96"
+    },
+    "Source/FusionWave/Machine1_FusionObservedProfile.mqh": {
+      "bytes": 3384,
+      "sha256": "6afcd013cd3c95a7557a8c8ea7dbd905ab6585cadecdddadfec2ec3a8c9ecef4"
+    },
+    "Source/FusionWave/Machine1_FusionOuterWave.mqh": {
+      "bytes": 12025,
+      "sha256": "ce9657ee111914cd9b4a9a0ca13cd0201ad2f9989ab8bdff99f19a9390cb04ed"
+    },
+    "Source/FusionWave/Machine1_FusionOwnedCandidates.mqh": {
+      "bytes": 44533,
+      "sha256": "57df9975f83d9c87ae9fac6089d2d3d6b64c9d2d0c89374e4136634a260bca94"
+    },
+    "Source/FusionWave/Machine1_FusionOwnedInternal.mqh": {
+      "bytes": 6040,
+      "sha256": "e1f9e7345eee0bb904967efbc2c3b6b4f64f4594975bf7e74d31a65eda84b647"
+    },
+    "Source/FusionWave/Machine1_FusionParentAlternates.mqh": {
+      "bytes": 4957,
+      "sha256": "8a652baf923bf33bc10ae9e93cd97f4733d81ead6e3bf36f97eb2489ef121a49"
+    },
+    "Source/FusionWave/Machine1_FusionParentCountPath.mqh": {
+      "bytes": 1965,
+      "sha256": "2dc911fece4b8d389d262e2bd64cc7b392f6b184d7477262116084d5628a91f2"
+    },
+    "Source/FusionWave/Machine1_FusionParentDegree.mqh": {
+      "bytes": 14807,
+      "sha256": "f0f443b99a74e2b1603ffa03d39e13c3913c43a81313f9a38aab36dc9e360adf"
+    },
+    "Source/FusionWave/Machine1_FusionParentEvidence291.mqh": {
+      "bytes": 9736,
+      "sha256": "d09878579324ffddd632cde20534e099b5ce227fd9bf5eaabf68eb6369a0daeb"
+    },
+    "Source/FusionWave/Machine1_FusionParentNative.mqh": {
+      "bytes": 8511,
+      "sha256": "68c9cb2c198fe0a4f6f7b97acc52f85b37232b0abcea1ed19ee00749701e13f9"
+    },
+    "Source/FusionWave/Machine1_FusionParentProof.mqh": {
+      "bytes": 2723,
+      "sha256": "26ac3cdb15897d663ebf16786c3331c2b8127c92f647a2cbb83b05402ef1db55"
+    },
+    "Source/FusionWave/Machine1_FusionParentPullbackArea.mqh": {
+      "bytes": 7740,
+      "sha256": "07d5b3ebc5c3a47b8c09bf672db0122b237350f98d008d9d21f1d7cd25423e34"
+    },
+    "Source/FusionWave/Machine1_FusionParentRanges.mqh": {
+      "bytes": 4557,
+      "sha256": "c4b59280db9d4413b5bae19631d4d5e16549c6985a65c40b4a7d06cd3356d358"
+    },
+    "Source/FusionWave/Machine1_FusionParentRole.mqh": {
+      "bytes": 6575,
+      "sha256": "113090422bf350202a5160826420d654b8081f9eeac63f28f3b561e8f2c40c6d"
+    },
+    "Source/FusionWave/Machine1_FusionParentSelection.mqh": {
+      "bytes": 2588,
+      "sha256": "eafbcd815114ef034e0f1191befc58058be416d819a794bdc725c0f23a816fcf"
+    },
+    "Source/FusionWave/Machine1_FusionParentSessionPath.mqh": {
+      "bytes": 3744,
+      "sha256": "41bdd38ed1e2d1e54c361b92261504884a26f13594ccb4e9ec67f677f894eaac"
+    },
+    "Source/FusionWave/Machine1_FusionParentWindows.mqh": {
+      "bytes": 3895,
+      "sha256": "82ff28e4601bce02848627c80fdff3c0b6923260821967c7690cd5ba38534ab3"
+    },
+    "Source/FusionWave/Machine1_FusionPlanIdentity.mqh": {
+      "bytes": 500,
+      "sha256": "ac035d09b5b10b6060f49e78a5baa571be13dbd629a8adf740c7b586b8a30d35"
+    },
+    "Source/FusionWave/Machine1_FusionPlanProgram.mqh": {
+      "bytes": 22325,
+      "sha256": "313595c959d2511e35f0af583a01e173004e88c76956ce5da3b051f5db619e3f"
+    },
+    "Source/FusionWave/Machine1_FusionPlanScores.mqh": {
+      "bytes": 7280,
+      "sha256": "0a4dd78322a8936cc35e84ebb5b3ae4b2fa03bd3362816953ea9bc995a0a764a"
+    },
+    "Source/FusionWave/Machine1_FusionPlanView.mqh": {
+      "bytes": 12004,
+      "sha256": "a0b5dc092aa7cbd1180eefcfc269ea639d8991c918f8ea82cecd9430d6f2c100"
+    },
+    "Source/FusionWave/Machine1_FusionPriceMath.mqh": {
+      "bytes": 2031,
+      "sha256": "5cb6b0d311cb1bbb9f0fa221f0ceba2fa8e86d71fd815df0413c22d7a5cd4152"
+    },
+    "Source/FusionWave/Machine1_FusionRailPlan.mqh": {
+      "bytes": 2144,
+      "sha256": "8c9bb47cd67e59440892354251750a5bc21f2cf2fae59f2a8aeab709d387c728"
+    },
+    "Source/FusionWave/Machine1_FusionRecoveryDedupe2225.mqh": {
+      "bytes": 5053,
+      "sha256": "87eb4c915fce9646612084a8a09b6faca2f8d766121e2eb79bf5ed753f41b08e"
+    },
+    "Source/FusionWave/Machine1_FusionRecoveryGuard2225.mqh": {
+      "bytes": 11772,
+      "sha256": "c6f9cc5fcd941c5b209c5ebc33feaf389096d0bb792c0a1ea1ae129933997116"
+    },
+    "Source/FusionWave/Machine1_FusionRecoveryPublish2225.mqh": {
+      "bytes": 8047,
+      "sha256": "30938f37d2343ec0452404132ede9b58a9168b1397d380fc13ac9853531aa7ed"
+    },
+    "Source/FusionWave/Machine1_FusionRetest.mqh": {
+      "bytes": 1619,
+      "sha256": "804f35e3abbce4d1021e43640b98809e7919e61c40029c02a598fecf432d1378"
+    },
+    "Source/FusionWave/Machine1_FusionRightEdge.mqh": {
+      "bytes": 15584,
+      "sha256": "7568383bbd3b1b9d54e025d1c7a261c59d37266e131fe17591763d1f50920b0d"
+    },
+    "Source/FusionWave/Machine1_FusionRightEdgeExtremes.mqh": {
+      "bytes": 4608,
+      "sha256": "838e831d44eb00af5ef68f15416981f8c90d0d9b3effad1cf451064d93c09260"
+    },
+    "Source/FusionWave/Machine1_FusionRuntimeFeeds.mqh": {
+      "bytes": 3146,
+      "sha256": "2376497570599c7c4b244c97a9ea1014efce382564f08298c4ac3a7f042f8ea0"
+    },
+    "Source/FusionWave/Machine1_FusionScene.mqh": {
+      "bytes": 17569,
+      "sha256": "5fb4c616556b88034335de1ff19331446eb61590bc1e798b17d5294357777a9e"
+    },
+    "Source/FusionWave/Machine1_FusionScoreVector.mqh": {
+      "bytes": 5347,
+      "sha256": "7b6a94fb9199b8ca75d4ec999df0114bbfb7211088726acfd69976f6e4edb565"
+    },
+    "Source/FusionWave/Machine1_FusionSessions.mqh": {
+      "bytes": 3931,
+      "sha256": "5afac56d4d34fe6944e9d9b505bb0408188be51365c4771b22e502e6616fd0ba"
+    },
+    "Source/FusionWave/Machine1_FusionStringIndex.mqh": {
+      "bytes": 919,
+      "sha256": "43379eaff0c38b6e2651d798840a0e98f0ae8407cc9859089e6a148ac996bb7f"
+    },
+    "Source/FusionWave/Machine1_FusionSubwavePlan2224.mqh": {
+      "bytes": 2800,
+      "sha256": "a8fe8d1bea522a1bee583e0882b7125e62525e3c0c54adcfac6ee82b32b3c235"
+    },
+    "Source/FusionWave/Machine1_FusionSubwaveReselect2224.mqh": {
+      "bytes": 17868,
+      "sha256": "ddecdece6eec68f2592c5ea27b4ba32657817d621cb7a3fc0f3536aaec2fc226"
+    },
+    "Source/FusionWave/Machine1_FusionSubwaveRules.mqh": {
+      "bytes": 2098,
+      "sha256": "af49cff682719278a800736f6fba0cafa4f60d34ae6d347dbb32f1fd6086261a"
+    },
+    "Source/FusionWave/Machine1_FusionSwingExtremes.mqh": {
+      "bytes": 4017,
+      "sha256": "b774dc2863b69fe8b43f19e2ef8e1f3e6d0a2149c26b3966153af1a221de770d"
+    },
+    "Source/FusionWave/Machine1_FusionSwingPreview.mqh": {
+      "bytes": 1663,
+      "sha256": "6bbe58c19770e5501d19ee1135c0ec88ce6480a3dfff512efd9d2302eb790f4a"
+    },
+    "Source/FusionWave/Machine1_FusionSwingStructure.mqh": {
+      "bytes": 7003,
+      "sha256": "c0dd4792f5cd9b64444074ee2bb5320253653f1c09027beaa4d653b08e113d18"
+    },
+    "Source/FusionWave/Machine1_FusionWaveContext.mqh": {
+      "bytes": 60998,
+      "sha256": "f6ebf1b73480326dbfa81aab6cd56d155b4bce134778161230769caf2fdb28fe"
+    },
+    "Source/FusionWave/Machine1_FusionWaveCount.mqh": {
+      "bytes": 4079,
+      "sha256": "8f34c54ed9116783e2d118be0221b16df0d5f8b80dd7f6a15cbae65107c74148"
+    },
+    "Source/FusionWave/Machine1_FusionWaveInstance.mqh": {
+      "bytes": 2133,
+      "sha256": "dbf93d74592a518f8aed887362acfcafffd3bb8af8d6f01f7b676de0866ac034"
+    },
+    "Source/FusionWave/Machine1_FusionWaveLayers.mqh": {
+      "bytes": 2393,
+      "sha256": "4db12abd7c8b1abf2520610f7f5eca52ef4c11c622a1d705d7ec4065e7fdbd57"
+    },
+    "Source/FusionWave/Machine1_FusionWaveOwnership.mqh": {
+      "bytes": 887,
+      "sha256": "ab47e4fff0249961306faba243acd75ff014cec0abb1288e3b9102363244348d"
+    },
+    "Source/FusionWave/Machine1_FusionWaveRules.mqh": {
+      "bytes": 19592,
+      "sha256": "592626fcc3cbde6af1ef50d4427736476752faaa2cfcd96c7eee13b7bb396bce"
+    },
+    "Source/FusionWave/Machine1_FusionWaveShape.mqh": {
+      "bytes": 2483,
+      "sha256": "c4b3c1ce9821891dc0239fe3d6e96f61cee281ac55e5a3246ac9c8cd9ff0078c"
+    },
+    "Source/FusionWave/Machine1_FusionWaveView.mqh": {
+      "bytes": 4705,
+      "sha256": "7958e41c0462ace689379ca1192c910e3e1959d0cfe5e1e383e798c0d152fe4a"
+    },
+    "Source/FusionWave/Machine1_FusionWave_2218_SpeedSwingWorker.mq5": {
+      "bytes": 4772,
+      "sha256": "cfe42de6bb97a8aa720909e7bee3633bfe9cdec92ff8ad322240ac77df027aa5"
+    },
+    "Source/FusionWave/Machine1_FusionWindowAlternates.mqh": {
+      "bytes": 8094,
+      "sha256": "346f67c81a42005c6ef4aa1cc81e2fc19312914b8a6fd0ff340cb848450a542e"
+    },
+    "Source/FusionWave/Machine1_FusionWindowEdgeExtremes.mqh": {
+      "bytes": 5481,
+      "sha256": "9fbc9f055a045e2e943544b72d30a8662da35545bc70dd1e2bb29ecdda44b6c8"
+    },
+    "Source/FusionWave/Machine1_FusionWindowLifecycle.mqh": {
+      "bytes": 4367,
+      "sha256": "9377097b1715abedd733db68fc5d3dd28b10ef20acf9487bac01532a49166d4c"
+    },
+    "Source/FusionWave/Machine1_ParentWatch.mqh": {
+      "bytes": 11139,
+      "sha256": "d5b8d8ba7c583568d4ce248ee2827a213aa2e778bc75a890b64e6d0b96e65ef9"
+    },
+    "Source/FusionWave/Machine1_PrebreakWitness.mqh": {
+      "bytes": 9853,
+      "sha256": "0041f2caaa4756c44df87d8273a91d1a559446ed3f22371014c35c7c74a5bb8b"
+    },
+    "Source/FusionWave/Machine1_PrebreakWorker.mqh": {
+      "bytes": 5726,
+      "sha256": "67418150a87269a777db4e5594ccc65f6be7760136f955fb2a2040c4c1e64466"
+    },
+    "Source/FusionWave/Machine1_RetainedWatch.mqh": {
+      "bytes": 10857,
+      "sha256": "52438f8902aeb898b8fa1da0139169f46ef7dfcf39efade0a6e0d9fd1d3df9e9"
+    },
+    "Source/FusionWave/Machine1_ReversalBridge.mqh": {
+      "bytes": 7407,
+      "sha256": "e235445936b917444f86c781dc287f5e8c63e2d37c488f6aedd1c3de79da1df1"
+    },
+    "Source/FusionWave/Machine1_RouteContract.mqh": {
+      "bytes": 4474,
+      "sha256": "d366c5cb62e869d331cc501c7fd9697d411e25d4699ebae44adf5cc9dad0442c"
+    },
+    "Source/FusionWave/Machine1_RoutePublish.mqh": {
+      "bytes": 1353,
+      "sha256": "275ad79c54d7dae62b04927272faa2fc467359ca20ab9604895a8ff586eb84eb"
+    },
+    "Source/FusionWave/Machine1_SequenceContract.mqh": {
+      "bytes": 2041,
+      "sha256": "cb31d0fcb84039d49604426fa75dc3d9d3bb33f00e9acfc41090f3eaedde7e5f"
+    },
+    "Source/FusionWave/Machine1_TrendLedger.mqh": {
+      "bytes": 12635,
+      "sha256": "bcc6a91a2fc89356748c987cd3cb1c1cd14a6f332ad1bb193c110ef445d7396d"
+    },
+    "Source/FusionWave/Machine1_TwoScoreAllSources.mqh": {
+      "bytes": 6890,
+      "sha256": "b5feb527cfcdd88f95df56c8e6dd4223d581c809be8fe4ba956b049cfbe7c1dd"
+    },
+    "Source/FusionWave/Machine1_TwoScoreBookParent.mqh": {
+      "bytes": 10516,
+      "sha256": "de8449fe389e55a9f336ad90e8d7e9c6551b894660b4c4bfd41084e5a2c18f0b"
+    },
+    "Source/FusionWave/Machine1_TwoScoreBookWitness.mqh": {
+      "bytes": 1888,
+      "sha256": "369ef4d8d4c44ca8ab85297b09671af319e37b202c328df71ebec67039a53943"
+    },
+    "Source/FusionWave/Machine1_TwoScoreCandidate.mqh": {
+      "bytes": 12195,
+      "sha256": "d9176e3085a4103d694563301107d17da177e10808a29cfe3bdc754e8c35a162"
+    },
+    "Source/FusionWave/Machine1_TwoScoreContinuousHistory.mqh": {
+      "bytes": 4263,
+      "sha256": "ed6c3e68fe096b5bf7ba9b6b9dc80ef9782a99a332aadb2466ab266e72533eeb"
+    },
+    "Source/FusionWave/Machine1_TwoScoreContinuousLedger.mqh": {
+      "bytes": 16725,
+      "sha256": "a596d9acf29d9d57c8d205685bf70394bf6e742d848a4d5033865368b1e19c24"
+    },
+    "Source/FusionWave/Machine1_TwoScoreContinuousLive.mqh": {
+      "bytes": 6858,
+      "sha256": "1f25ccec0b065d0a81d8f21a810f35094f675b7bc1df0f105b760adebada3bc9"
+    },
+    "Source/FusionWave/Machine1_TwoScoreContinuousPermission.mqh": {
+      "bytes": 7168,
+      "sha256": "f0df28997e8a4efc40c95016ffde9eefd35d96a2aa58a262d3c4f72b2b83fcf2"
+    },
+    "Source/FusionWave/Machine1_TwoScoreContinuousUnits.mqh": {
+      "bytes": 8248,
+      "sha256": "1d5f982ca2de1517bd9766b5cdb307e7ed9047687b8bcebe8a0e7499a62bafd2"
+    },
+    "Source/FusionWave/Machine1_TwoScoreContinuousWorker.mqh": {
+      "bytes": 7232,
+      "sha256": "b550ec51f787b52ea18e87718dc41a0927ed8e83eb8272e847f67073bdb2866f"
+    },
+    "Source/FusionWave/Machine1_TwoScoreCorridorView.mqh": {
+      "bytes": 2244,
+      "sha256": "8da0864ae06f2b466901cd010f71fb4fe3071b88a86812082858e4dbe680af6b"
+    },
+    "Source/FusionWave/Machine1_TwoScoreHistoricalReturn.mqh": {
+      "bytes": 4664,
+      "sha256": "4c91fb05f52f0f8a971e4b7e8c3dff464392f09082e750d00afa41098c8834ca"
+    },
+    "Source/FusionWave/Machine1_TwoScoreLifecycle.mqh": {
+      "bytes": 20976,
+      "sha256": "6191f0a260de39f8f7b9e1b8893adf9d2cf40b3143539160b54624ce217bb7ec"
+    },
+    "Source/FusionWave/Machine1_TwoScoreParentRefresh.mqh": {
+      "bytes": 2808,
+      "sha256": "b1382c7e0cef0298ef3561c0e2fde2da1beea44a3cf3c5b1da8e226decdcf693"
+    },
+    "Source/FusionWave/Machine1_TwoScoreTrendStage.mqh": {
+      "bytes": 2894,
+      "sha256": "9bfd387774be70ae2e39187b92b4e0e860ca6da9b9c7a90b9883ea21a723dee5"
+    },
+    "Source/FusionWave/Machine1_UnifiedBookFusionContract.mqh": {
+      "bytes": 36773,
+      "sha256": "cf09a6164d04ccde9b0e858531e27882a70a44340c7dfc03b821f9e5cdb32d30"
+    },
+    "Source/FusionWave/Machine1_UnifiedFusionAdapter.mqh": {
+      "bytes": 3577,
+      "sha256": "eaa529936b813d01b98a1152a8aaf2e19005eb3541712d0ba615a3a9a5cb2554"
+    },
+    "Source/FusionWave/Machine1_UnifiedFusionPublish.mqh": {
+      "bytes": 8490,
+      "sha256": "47e3c7f7b792de2f7b7f0f23ea7d66d423ff9be60f7697c0c3ca5940ce0e091b"
+    },
+    "Source/FusionWave/Machine1_UnifiedFusionSource.mqh": {
+      "bytes": 9478,
+      "sha256": "0556932292524e2fc2db361627cec4f126074fa783317f2a2ded02ec6f47b001"
+    },
+    "Source/FusionWave/book_native/BookGuidedFormation.mqh": {
+      "bytes": 1653,
+      "sha256": "515779fd3409e74611be6409d5ca79398c01b4dd449a806b29f9f28e5ba21562"
+    },
+    "Source/FusionWave/book_native/BookGuidedFrame.mqh": {
+      "bytes": 32965,
+      "sha256": "c832c89301eb6c4c1defc251429f16110ea40f4e9d74aa641dd5da0ef3eb861a"
+    },
+    "Source/FusionWave/book_native/BookGuidedGeometry.mqh": {
+      "bytes": 11900,
+      "sha256": "2236f27b3659b6c2c8efad0242c6edacb13e8ffee41335897afc5035d2a87bd0"
+    },
+    "Source/FusionWave/book_native/BookGuidedPrefixTurning.mqh": {
+      "bytes": 2354,
+      "sha256": "02b93ae073d9e21045a78019ca64887a9b059e85947cd05d91ef916ad391d8f5"
+    },
+    "Source/FusionWave/book_native/BookGuidedScopePhases.mqh": {
+      "bytes": 4240,
+      "sha256": "ef3017793351fe69e6be3a104841fa4f927738aa836ec59ffd77628a4b36d822"
+    },
+    "Source/FusionWave/book_native/BookGuidedSessionScope.mqh": {
+      "bytes": 3019,
+      "sha256": "889cc090e4fd4f34a44bd1858b0bc279557830b632cbd1fda0f50f4552810557"
+    },
+    "Source/FusionWave/book_native/BookGuidedShiftLife.mqh": {
+      "bytes": 2592,
+      "sha256": "cd20ba28f464a87b5fb2254313c8a10fdcd99bfd154733ab11f50c2c2edfada7"
+    },
+    "Source/FusionWave/book_native/BookGuidedStages.mqh": {
+      "bytes": 6063,
+      "sha256": "0aaa7e8af44405495f7a1d32336e16f86efb1c05ce52989fbaad7c23d2e5d6cb"
+    },
+    "Source/FusionWave/book_native/BookGuidedTerminalTurning.mqh": {
+      "bytes": 4052,
+      "sha256": "428c2e3dfe6a41e932f94ff933680063e5684fc5de8ce176063cbbcd0e861ced"
+    },
+    "Source/FusionWave/book_native/BookGuidedTurningLife.mqh": {
+      "bytes": 3298,
+      "sha256": "6550b4bfc79ed4625ff9522548aac412f77c1b1ebf0831c940359a2f5f81ce26"
+    },
+    "Source/FusionWave/book_native/BookNativeBreakout.mqh": {
+      "bytes": 6536,
+      "sha256": "8ef397a3b92e6d26a66f098bab574b41b14ecd26947c9ede4319a895bc674bfd"
+    },
+    "Source/FusionWave/book_native/BookNativeChannelQuality.mqh": {
+      "bytes": 5077,
+      "sha256": "5f748ff360ab989b0fe185a5b0e9e6ac6a937a582c8e0447e4f48e3d560a2882"
+    },
+    "Source/FusionWave/book_native/BookNativeDelivery.mqh": {
+      "bytes": 8124,
+      "sha256": "3fffd2219dd561aa02ac44be0bd15d66d0cd43f6578ab649987aca7db00801f3"
+    },
+    "Source/FusionWave/book_native/BookNativeEvents.mqh": {
+      "bytes": 6504,
+      "sha256": "abd789d9d622da34a5150c6dfa831b2790cf5dca17a395c1079c6157a8ae0f50"
+    },
+    "Source/FusionWave/book_native/BookNativeFollow.mqh": {
+      "bytes": 3342,
+      "sha256": "f98526505b0c745e7f430c47d3ddcd0363cd1436f23d6c80d0de872f504dc6ed"
+    },
+    "Source/FusionWave/book_native/BookNativeForce.mqh": {
+      "bytes": 5720,
+      "sha256": "7f0c6c0f770aef69b4276162bd3d529e4e5b19ed4e19ecbb0d269933190a308f"
+    },
+    "Source/FusionWave/book_native/BookNativeFrame.mqh": {
+      "bytes": 122969,
+      "sha256": "4af6a0d87952cde72a50c802a3436f2890925018c78509b36a5da53f3d7a95fc"
+    },
+    "Source/FusionWave/book_native/BookNativeGeometry.mqh": {
+      "bytes": 22232,
+      "sha256": "563ac749b5c02558d5ed8c7b79eb9e744ee922e344cfb1784ae52ff63f93d363"
+    },
+    "Source/FusionWave/book_native/BookNativeIdentity.mqh": {
+      "bytes": 740,
+      "sha256": "c68041afa97ef21884d0e51ffd3d4af0b0980ec76a83571e23bc64b705152ad5"
+    },
+    "Source/FusionWave/book_native/BookNativeLineContract.mqh": {
+      "bytes": 15014,
+      "sha256": "5fa649fc5a539c82ae84cc59e46daa3822d82299f9da1008d220d33370fd9719"
+    },
+    "Source/FusionWave/book_native/BookNativePair.mqh": {
+      "bytes": 10101,
+      "sha256": "9cb08c3238b79c33ddd5d1a8ab7eb7a16f58e5defe81f9d2ef3a7f19ae41962c"
+    },
+    "Source/FusionWave/book_native/BookNativePatterns.mqh": {
+      "bytes": 7570,
+      "sha256": "00050bf0057e901d41e0ee21d85968b11e9e03cabcdd8fd1e65ec8e4400ac1fe"
+    },
+    "Source/FusionWave/book_native/BookNativePhaseBinding.mqh": {
+      "bytes": 4494,
+      "sha256": "bb247da8986eb21ff6f9e3729c971082ed086b79e07a5fde093ab9dbb43d91cf"
+    },
+    "Source/FusionWave/book_native/BookNativePhases.mqh": {
+      "bytes": 8605,
+      "sha256": "fb4667f9c2943c07315ab5169ed0ca5132154972248a39e7bd9dbdb5c48dcf49"
+    },
+    "Source/FusionWave/book_native/BookNativeProjection.mqh": {
+      "bytes": 4577,
+      "sha256": "8af4da720b8ac8503742279c11a11a90df4acd562570c4290dbe385b72220476"
+    },
+    "Source/FusionWave/book_native/BookNativeRecovery.mqh": {
+      "bytes": 8815,
+      "sha256": "bcf4816e0208370e461d21c2cc3585c824904987ea772714a88c9748b83197b4"
+    },
+    "Source/FusionWave/book_native/BookNativeResponse.mqh": {
+      "bytes": 4251,
+      "sha256": "dbefc5096de794db3fb39b5868683f367df0342dbb163f0907a6e2da91ef49f3"
+    },
+    "Source/FusionWave/book_native/BookNativeSource.mqh": {
+      "bytes": 18791,
+      "sha256": "ab3af424510c4c78f9c70fc2f48e253b5d1cd91a1e20cc8a630457caae0d7cf7"
+    },
+    "Source/FusionWave/book_native/BookNativeStop.mqh": {
+      "bytes": 4838,
+      "sha256": "88fe3ecb3a7b5328593e73d1d6972787990862132f0abb26da48fe78975ec7cd"
+    },
+    "Source/FusionWave/book_native/BookNativeStructure.mqh": {
+      "bytes": 6388,
+      "sha256": "741fdc1e4bb67f31f81174a66f16c826a064867be525ead666b6771e42879590"
+    },
+    "Source/FusionWave/book_native/BookNativeTurning.mqh": {
+      "bytes": 13865,
+      "sha256": "b2e13c26747a01e065752c1fb585a9539bb4d80ca5ba960a7cfd0ba3e1d47a7c"
+    },
+    "Source/FusionWave/book_native/BookNativeWaveBranches.mqh": {
+      "bytes": 10072,
+      "sha256": "87f8a6756a78a0de3a5726f0402ecefa744d30d2caa96ab20606875c0cc787d6"
+    },
+    "Source/FusionWave/book_native/BookNativeWaveCorrection.mqh": {
+      "bytes": 4787,
+      "sha256": "4f859aa2773bfa4fe1d0396fd0619efd5b9309ec642f45032d85b0a999a04297"
+    },
+    "Source/FusionWave/book_native/BookNativeWaveCount.mqh": {
+      "bytes": 24348,
+      "sha256": "02f5c7357905d8226722fbc4bb5eebfd71154a71e806d38777fdc00f837aae35"
+    },
+    "Source/FusionWave/book_native/BookNativeWaveDegree.mqh": {
+      "bytes": 7229,
+      "sha256": "9eb28470f2c220c4129a5498e5082aea09e737cb26b4c9d18e12253dd1ad3480"
+    },
+    "Source/FusionWave/book_native/BookNativeWaveProcess.mqh": {
+      "bytes": 9192,
+      "sha256": "0a6da7c55c766996cd416111adc10f37ef64814914b5a6ed45a3fa67c5532d6d"
+    },
+    "Source/FusionWave/book_native/BookNativeWholeSources.mqh": {
+      "bytes": 9400,
+      "sha256": "a32a5417e0f3236a6adcfbdf0d301ed0efdc2fa253f3db80075075c6f6582b53"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeBuild.mqh": {
+      "bytes": 156,
+      "sha256": "851ffae8905aed2cf3523bc1c35776208d935b23e1734494b24b4c43fc3cdb8a"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeChannel.mqh": {
+      "bytes": 6075,
+      "sha256": "f097a287ed3799b2d39a27d0c62b73b3741af4ae718f5a67dccfa4006c248aa6"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeContext.mqh": {
+      "bytes": 7767,
+      "sha256": "b8c437c0ac244b295caf17effcb32b271b2e28c81c2fc756d41a678af78b6ad8"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeFamilies.mqh": {
+      "bytes": 27602,
+      "sha256": "74759a92c285e7a5179dda40c400cda19301bca4e17c89190ebfa440c627bb35"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeFeed.mqh": {
+      "bytes": 7110,
+      "sha256": "a1b2e6eb38b946f32c4bc4e670392c19f656d0ba1fbd4ac7df7d652696cc7a75"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeForce.mqh": {
+      "bytes": 8330,
+      "sha256": "6b66c3c0aca669ca13b9069b5ebd5559e85bd09992138210508367cba1bf7486"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeGraph.mqh": {
+      "bytes": 15006,
+      "sha256": "f7e83a36c68dfcb230bd6bf3dabb41d50d89a692d203b65115c5828bcd35a66c"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeGraphIndex.mqh": {
+      "bytes": 3919,
+      "sha256": "ffa944b51e621727be66f99d542b661ece254d851912bcccc3a9d210852a9f32"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeIdentity.mqh": {
+      "bytes": 9907,
+      "sha256": "52bccd28d7dfa26c4cb5385e0a10c9039ae1f67e553931cdf448ed610c426961"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeKernel.mqh": {
+      "bytes": 14214,
+      "sha256": "702deac2a61107060b77ad955d1b2a772bc20e35cd3acf27735b83d4e36819f1"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeLegacyKey.mqh": {
+      "bytes": 5975,
+      "sha256": "6d2a2459ecf5b00879170618641cad254ff22decc35f1a55167a2d9744eaace2"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeMeasure.mqh": {
+      "bytes": 4981,
+      "sha256": "7a486434f4fc400854baef6097f630294a253048855c1b3d8c5b23adac9bf005"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeOpposing.mqh": {
+      "bytes": 9924,
+      "sha256": "e92c9e1c71191702353dc7ba3ca2c42ac69539f6edf22c246e2b2f80e132b54a"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeOuter.mqh": {
+      "bytes": 10938,
+      "sha256": "e08d1091424923ba11df50963d053115e754b39b91dc676fade03b7cd2fb19a0"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeOwnership.mqh": {
+      "bytes": 9234,
+      "sha256": "2548f357a6c441c7f58e0a58adbd3b6064bac6fefa3a26205c8f4a4fb7162bad"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativePeriod.mqh": {
+      "bytes": 6411,
+      "sha256": "695d8fed7e6f6085445448f88db5498577203fd5daf13a7bc9d13b71abfdd381"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeRegime.mqh": {
+      "bytes": 6438,
+      "sha256": "d0b4c40b9e25a325da44be3ca81d40355c849ffc2d3e334e1cbc69ddbb9823b6"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeReturn.mqh": {
+      "bytes": 6761,
+      "sha256": "bc502a464b8f7a51d677a92c055791735e6ede04c1aaf2013315ebbb9ecd05c7"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeSequence.mqh": {
+      "bytes": 9570,
+      "sha256": "abf976cf3ff22c11b2fda53c39589f70313d6b2cc02e9e1519eed81b4920b8fc"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeSources.mqh": {
+      "bytes": 5637,
+      "sha256": "743dd3c2df7acbd5dbc0bdb6454bc53ea109eaf68a009fc780c8e21f3c32a7a8"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeThreePush.mqh": {
+      "bytes": 5052,
+      "sha256": "23a7bc92360f371660b221fe4d31c080a977626b698809a036dce6251dc15ed4"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeViewport.mqh": {
+      "bytes": 3216,
+      "sha256": "aa3974fd285c97127a9f85401b0cc63f688f3750e059576945366b8fd1569f3f"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeWholeForce.mqh": {
+      "bytes": 4925,
+      "sha256": "6acd2bbdd02a5da7acc1746d5ea8b7f7545896e6be8e401fa226226e557722a3"
+    },
+    "Source/FusionWave/unified_native/Machine1_UnifiedNativeWholeRulers.mqh": {
+      "bytes": 13216,
+      "sha256": "98b50083531e34ddd6796622a9bd9a9d1e2d2d1610c8d55b2810c57575cfe029"
+    },
+    "Source/FusionWave_MainPullback/FW_Levels.mqh": {
+      "bytes": 9298,
+      "sha256": "18ff86940a7b3161707d3407dcc3398b0491edcf16029f194ba8e53446128519"
+    },
+    "Source/FusionWave_MainPullback/FW_LevelsH.mqh": {
+      "bytes": 9493,
+      "sha256": "60f1b7c2d80be41cad6a76f23118005d4ebe92681b5f8fad896d5c384804a923"
+    },
+    "Source/FusionWave_MainPullback/FW_MainPb.mqh": {
+      "bytes": 5411,
+      "sha256": "8fbd6846240fc9e0d2086c2a8e934f4904c7b8233f98ef9521961bfe5d50a6c0"
+    },
+    "Source/FusionWave_MainPullback/FW_MainPb22.mqh": {
+      "bytes": 9454,
+      "sha256": "409e1f06c813e9c8fcfda44eba2b58b74211ce886cffac28cc89b9f1b1a4e50e"
+    },
+    "Source/FusionWave_MainPullback/FW_MainPb26.mqh": {
+      "bytes": 10210,
+      "sha256": "ad165d0f37433b91ca555a49255a5862453e02cd40caa1048f22be2d98280ccc"
+    },
+    "Source/FusionWave_MainPullback/FW_PbRule.mqh": {
+      "bytes": 3413,
+      "sha256": "0caff680fe0e0afe2070f6c3d4b157f75e275ceb41c292626c2df748cc19d49a"
+    },
+    "Source/FusionWave_MainPullback/FW_Tree.mqh": {
+      "bytes": 6451,
+      "sha256": "85cec5ffb2b0b600f82cfb395212cb163e9a49b5b9b5ba27ace6c0d4a6f24fca"
+    },
+    "Source/FusionWave_MainPullback/FW_TreeModel.generated.mqh": {
+      "bytes": 94461,
+      "sha256": "31dc3cc0fe219b1ce115b07bf8f8cdf2f84ea4e7b50cb9e883474d53b4281d92"
+    },
+    "Source/FusionWave_MainPullback/FW_TreeModel22.generated.mqh": {
+      "bytes": 185412,
+      "sha256": "23adfe9c611b6095aff0af382923045592456cf2f5283e2877410e8454d48365"
+    },
+    "Source/FusionWave_MainPullback/ForexAIChartInteraction.mqh": {
+      "bytes": 840,
+      "sha256": "2d2f444bdc25e7abbc2812683b1af6824a7a0de96e6b173e53d510d4158610be"
+    },
+    "Source/FusionWave_MainPullback/FusionWave_MainPullback.mq5": {
+      "bytes": 17746,
+      "sha256": "3883e429519ac8895d8c08d21a58191816fed4f8e01851c1e83d2265fc8a7d22"
+    },
+    "Source/ICTProfiles/ForexAIChartInteraction.mqh": {
+      "bytes": 1949,
+      "sha256": "fb69618d431af328cdc4f2a5617aa3d21a4222f16c6f2bc4dae5bab21f2cbfcd"
+    },
+    "Source/ICTProfiles/ICT_AMD.mqh": {
+      "bytes": 27653,
+      "sha256": "71d672917b7a71c707e6c125d5f11f454adc2381a24775790e3772dcb6fbfec7"
+    },
+    "Source/ICTProfiles/ICT_AMD_Example_Data.mqh": {
+      "bytes": 19441,
+      "sha256": "5c75d63025261608def6e028d21bdb10f455e8b6b169decffe2290d392593b9f"
+    },
+    "Source/ICTProfiles/ICT_AMD_Examples.mqh": {
+      "bytes": 1835,
+      "sha256": "27a210896de7a59cc9d2b7955e1bb649504f9977d188d85dfea9329b18a3d514"
+    },
+    "Source/ICTProfiles/ICT_AMD_Reference.mqh": {
+      "bytes": 18532,
+      "sha256": "ebbd5196883b266240919e93ec5d7277bf265a3659585f87640ac72691e0508f"
+    },
+    "Source/ICTProfiles/ICT_FVG_View.mqh": {
+      "bytes": 5150,
+      "sha256": "ec37ead2b132fb2d16c2f0866f68bf67807cb90d271882dacd0d0ae2fbd4d082"
+    },
+    "Source/ICTProfiles/ICT_H1_Profiles.mq5": {
+      "bytes": 80393,
+      "sha256": "74fe3b11fc99cb067990bf9dfc861da4d7720e7cc9ce3f884d341243b63154f6"
+    },
+    "Source/ICTProfiles/ICT_IPDA_View.mqh": {
+      "bytes": 14850,
+      "sha256": "67ef8ad5f84af15867a4aed3b9178d3051376d2eb01d3b231d1f3541fcc607ce"
+    },
+    "Source/ICTProfiles/ICT_Liquidity_Pool.mqh": {
+      "bytes": 4520,
+      "sha256": "5e226a33912a407bc2f82e06882070ba6c35aced336b5d5e86af7fde8317934f"
+    },
+    "Source/ICTProfiles/ICT_News_Labels.mqh": {
+      "bytes": 30728,
+      "sha256": "7c2eb2d5fa1e8a671ffe29c41e498471b8617c6a8a2e6f6760d4f999f2aa14b6"
+    },
+    "Source/ICTProfiles/ICT_PO3_View.mqh": {
+      "bytes": 6604,
+      "sha256": "fc18c6c8d12dcf67ea98eda92991ae7ad257611a82236d3a69655b86daf53946"
+    },
+    "Source/ICTProfiles/ICT_Period_SMT.mqh": {
+      "bytes": 9750,
+      "sha256": "cd89c3ac8ee5195afc59af2d3ac49e4414017cb672763272023f409895a52906"
+    },
+    "Source/ICTProfiles/ICT_Price_Brief.mqh": {
+      "bytes": 6375,
+      "sha256": "cfe3936c6bbdabaa876b560e20fffe321e89ab41d6a005c16e6a9288bb2a50f1"
+    },
+    "Source/ICTProfiles/ICT_Profile_Dashboard.mqh": {
+      "bytes": 12207,
+      "sha256": "dfc064f5860b783467ab14d8428b46e987bbd89fd67bb64e7b60d424b7d2e778"
+    },
+    "Source/ICTProfiles/ICT_Profile_Focus.mqh": {
+      "bytes": 1955,
+      "sha256": "bdc885a94c17b8f6fb657327a6f4ac8c7557e03241fbbad1343cd8a304367aa9"
+    },
+    "Source/ICTProfiles/ICT_SMC_View.mqh": {
+      "bytes": 16911,
+      "sha256": "e53850a6595bf2f185ffdb28f4731bcf0b2c07b3ba06b157bd0bdf36a1a3db4e"
+    },
+    "Source/ICTProfiles/ICT_Session_View.mqh": {
+      "bytes": 29730,
+      "sha256": "22a2a56bcd5dfc68ae4c9a1d0b6e73b0e5cfd9ae4c3bde0f39777f3bb1bf6b37"
+    },
+    "Source/ICTProfiles/ICT_Week_Scale.mqh": {
+      "bytes": 6564,
+      "sha256": "57042264e957f2ab9e6874501a44db0e4e91b17719f1f562c3cae8888860834a"
+    },
+    "Verification/assembled_reference_bridge_replay.json": {
+      "bytes": 3948,
+      "sha256": "22f95cc9838fc93366905c34d82ad1efe480297cf57e56ad05ca62004d45b271"
+    },
+    "Verification/assembled_reference_projects.json": {
+      "bytes": 1020922,
+      "sha256": "958736990d0ff116c9387fce5e11dce284fe1e0b2de3b6913eea595b7a21e809"
+    },
+    "Verification/native_compile.txt": {
+      "bytes": 66,
+      "sha256": "50a8c3df53f6170c75c23a8d8fc1aa538a0aff32846191607a73c0192cc1ecdf"
+    },
+    "Verification/six_classic_days.json": {
+      "bytes": 9638,
+      "sha256": "bc29a7037212151f795dff114cd55c933a0b770fe17100ee011d4881c4b59ad1"
+    }
+  }
+}
