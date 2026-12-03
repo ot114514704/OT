@@ -1,0 +1,110 @@
+{
+  "version": "1.52",
+  "source_captured_at": "2026-12-03T12:55:25+08:00",
+  "type": "MT5 custom indicator",
+  "entry_point": "MQL5/Indicators/ICTProfiles/ICT_H1_Profiles.mq5",
+  "build": {
+    "tool": "MetaEditor 64-bit",
+    "errors": 0,
+    "warnings": 0
+  },
+  "files": {
+    "MQL5/Indicators/ICTProfiles/ForexAIChartInteraction.mqh": {
+      "bytes": 1949,
+      "sha256": "fb69618d431af328cdc4f2a5617aa3d21a4222f16c6f2bc4dae5bab21f2cbfcd"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_AMD.mqh": {
+      "bytes": 27653,
+      "sha256": "71d672917b7a71c707e6c125d5f11f454adc2381a24775790e3772dcb6fbfec7"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_AMD_Example_Data.mqh": {
+      "bytes": 19441,
+      "sha256": "5c75d63025261608def6e028d21bdb10f455e8b6b169decffe2290d392593b9f"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_AMD_Examples.mqh": {
+      "bytes": 1835,
+      "sha256": "27a210896de7a59cc9d2b7955e1bb649504f9977d188d85dfea9329b18a3d514"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_AMD_Reference.mqh": {
+      "bytes": 18532,
+      "sha256": "ebbd5196883b266240919e93ec5d7277bf265a3659585f87640ac72691e0508f"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_CISD.mqh": {
+      "bytes": 4805,
+      "sha256": "d6246ab07813a41e9f61f7fff3a986cb7990732304ffa38c41e6cbc8c3ad4f84"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_FVG_View.mqh": {
+      "bytes": 9084,
+      "sha256": "49c6070a3929c54a30139c51cad4524a0415beb5257cefe1c2e75155af2223d4"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_H1_Profiles.ex5": {
+      "bytes": 546998,
+      "sha256": "f4af8784f305b3f549c2d0c7d383f32edb6e4d642c405168176121dd9e7353ce"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_H1_Profiles.mq5": {
+      "bytes": 81193,
+      "sha256": "a64a30685e6132f84362d6c13efe8f8ed1a3507d3ab3aeeded063e82aa30b2ff"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_IPDA_View.mqh": {
+      "bytes": 14850,
+      "sha256": "67ef8ad5f84af15867a4aed3b9178d3051376d2eb01d3b231d1f3541fcc607ce"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_Liquidity_Pool.mqh": {
+      "bytes": 4520,
+      "sha256": "5e226a33912a407bc2f82e06882070ba6c35aced336b5d5e86af7fde8317934f"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_News_Labels.mqh": {
+      "bytes": 30728,
+      "sha256": "7c2eb2d5fa1e8a671ffe29c41e498471b8617c6a8a2e6f6760d4f999f2aa14b6"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_OB_View.mqh": {
+      "bytes": 8896,
+      "sha256": "cf633e5f31aaa7448ea4fbfa8c7df11845a817f498d8ca5f72774074260f3628"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_Period_SMT.mqh": {
+      "bytes": 9750,
+      "sha256": "cd89c3ac8ee5195afc59af2d3ac49e4414017cb672763272023f409895a52906"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_PO3_View.mqh": {
+      "bytes": 6604,
+      "sha256": "fc18c6c8d12dcf67ea98eda92991ae7ad257611a82236d3a69655b86daf53946"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_Price_Brief.mqh": {
+      "bytes": 6375,
+      "sha256": "cfe3936c6bbdabaa876b560e20fffe321e89ab41d6a005c16e6a9288bb2a50f1"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_Profile_Dashboard.mqh": {
+      "bytes": 12207,
+      "sha256": "dfc064f5860b783467ab14d8428b46e987bbd89fd67bb64e7b60d424b7d2e778"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_Profile_Focus.mqh": {
+      "bytes": 2853,
+      "sha256": "b5180ef0467f54013e0321ff2459d97033a22ba1e6fd5831bb92291dcf5dbfcc"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_Session_View.mqh": {
+      "bytes": 29730,
+      "sha256": "22a2a56bcd5dfc68ae4c9a1d0b6e73b0e5cfd9ae4c3bde0f39777f3bb1bf6b37"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_SMC_View.mqh": {
+      "bytes": 17551,
+      "sha256": "7412f670ff80af6a34dee463d69471ca5fafbba58c0c2d3801be3d80bbe1857f"
+    },
+    "MQL5/Indicators/ICTProfiles/ICT_Week_Scale.mqh": {
+      "bytes": 6564,
+      "sha256": "57042264e957f2ab9e6874501a44db0e4e91b17719f1f562c3cae8888860834a"
+    },
+    "README.md": {
+      "bytes": 2561,
+      "sha256": "a3b6c3220b810c543ac7c6e4c56c0aad6226e41b42f9ce4c3d07c974ee2fd1b5"
+    },
+    "verification/compile.log": {
+      "bytes": 2661,
+      "sha256": "8ba8384e46b9d1ce17e7df5e84b88110ba86ac11ed6a017ce7b95b2ac3af323b"
+    }
+  },
+  "archive": {
+    "name": "ict-xauusd-structure-1.52-20261203.zip",
+    "bytes": 652442,
+    "sha256": "f7e5b0c60ace9b5b9f651091f9ffd0aef5ccc19a11fbe8a12e504b3fe71b99a1"
+  }
+}
